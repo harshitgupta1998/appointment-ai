@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Book an Appointment</title>
+    <style>
+      body { font-family: system-ui, -apple-system, sans-serif; padding: 20px; max-width: 800px; margin: auto; }
+      label { display:block; margin-top:8px }
+      input, select, textarea { width:100%; padding:8px; margin-top:4px }
+      .row { display:flex; gap:12px }
+      .col { flex:1 }
+      button { padding:8px 12px; margin-top:12px }
+      .appointments { margin-top:20px }
+      .appt { border:1px solid #ddd; padding:8px; margin-bottom:8px }
+    </style>
+  </head>
+  <body>
+    <h1>Book an Appointment</h1>
+
+    <section id="booking">
+      <label for="provider">Provider</label>
+      <select id="provider"></select>
+
+      <label for="name">Your name</label>
+      <input id="name" placeholder="Full name" />
+
+      <label for="email">Email (optional)</label>
+      <input id="email" placeholder="you@example.com" />
+
+      <div class="row">
+        <div class="col">
+          <label for="start">Start</label>
+          <input id="start" type="datetime-local" />
+        </div>
+        <div class="col">
+          <label for="end">End</label>
+          <input id="end" type="datetime-local" />
+        </div>
+      </div>
+
+      <label for="notes">Notes</label>
+      <textarea id="notes" rows="3"></textarea>
+
+      <button id="book">Book appointment</button>
+      <div id="msg" role="status" aria-live="polite" style="margin-top:8px"></div>
+    </section>
+
+    <section class="appointments">
+      <h2>Existing appointments</h2>
+      <div id="list"></div>
+    </section>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

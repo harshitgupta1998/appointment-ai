@@ -1,0 +1,16 @@
+{
+  "name": "appointment-ai",
+  "version": "0.1.0",
+  "description": "Simple generic appointment booking demo (doctor-focused by default)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["appointment", "booking", "express", "sqlite"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  }
+}
