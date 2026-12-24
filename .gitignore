@@ -1,0 +1,60 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+build/
+.next/cache/
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+pip-wheel-metadata/
+*.egg-info/
+
+# Database files
+*.sqlite3
+*.db
+backend/appointments.db
+
+# Go
+/bin/
+vendor/
+*.exe
+*.test
+coverage.out
+
+# Build / coverage
+dist/
+coverage/
+
+# macOS
+.DS_Store
+
+# IDEs / editors
+.vscode/
+.idea/
+*.iml
+
+# Misc
+.cache/
+/.sass-cache
